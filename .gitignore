@@ -1,0 +1,8 @@
+# Compiler-generated files
+*.exe
+*.obj
+*.ilk
+*.pdb
+
+# Local editor settings
+.vscode/
